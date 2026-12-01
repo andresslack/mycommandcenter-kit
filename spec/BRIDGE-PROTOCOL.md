@@ -24,7 +24,7 @@ This protocol is AI-agnostic on purpose: any assistant that can read Drive files
 a) MyCommandCenter.md, the snapshot. Never edited by an external AI. Format:
 - First line: # MyCommandCenter Snapshot
 - Second line: Generated YYYY-MM-DD HH:MM (user's timezone)
-- Then, in order: the COACH aphorism set and its current position; Priority Rail open tasks (rank order, with due dates); done count (count only, not the log); panels in order, each with its items (title, detail, status, due date if any) and links; a Project item (SPEC.md section 3.8) also renders its Next and Stuck lines, taken from its first open action; Parking Lot called out by name; and a read-only section listing the board's Category/SubCategory taxonomy table (SPEC.md section 2.8), so an external AI suggests categories that actually exist. The taxonomy section is read-only: no Bridge action edits the table.
+- Then, in order: the COACH aphorism set and its current position; Priority Rail open tasks (rank order, with due dates); done count (count only, not the log); panels in order, each with its items (title, detail, status, due date if any; a done item, one whose completed_at is set, is marked done) and links; a Project item (SPEC.md section 3.8) also renders its Next and Stuck lines, taken from its first open action; Parking Lot called out by name; and a read-only section listing the board's Category/SubCategory taxonomy table (SPEC.md section 2.8), so an external AI suggests categories that actually exist. The taxonomy section is read-only: no Bridge action edits the table.
 - Keep it compact. It is a working view, not an archive.
 
 b) BRIDGE-README.md, the protocol file for external AIs. Its content is section 4 of this spec, rewritten in second person for the external AI, plus the rules in section 4.5. The setup prompt generates it from this spec; do not ship a separate copy in the kit.
@@ -98,7 +98,7 @@ due_date: 2026-11-09
 ```
 Optional changes: title, detail, notes, status, due_date, url. The value none clears a field.
 
-Project fields and next actions (SPEC.md section 3.8) cannot be created or changed through the Bridge: no request format carries them. Applying an add-panel-item or update-panel-item request leaves an item's type, its Project fields, and its next actions exactly as stored.
+Project fields and next actions (SPEC.md section 3.8) cannot be created or changed through the Bridge: no request format carries them. Applying an add-panel-item or update-panel-item request leaves an item's type, its Project fields, its next actions, and its completed_at exactly as stored: the Bridge is preservation-only for all of them, and an update that omits a field never clears it. The no-status-dot flag (SPEC.md section 3.6) is preservation-only in the same way: no request format carries it, and applying a request never sets or clears it. A url in an add-panel-item or update-panel-item request is written as the item's first Links entry and into its legacy url field, so the card and the editor agree (SPEC.md section 7 surface 1); an update that omits url leaves the item's links untouched.
 
 ### 4.4 Outcomes and renaming
 - Success: rename the file to APPLIED-<original name>. The board change is real before the rename.
