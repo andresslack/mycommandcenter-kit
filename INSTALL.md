@@ -63,7 +63,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Check-FileSaveLogRequireme
 
 Optional, if you already know your folders: add -Folders with your folders as one quoted string separated by semicolons, and -LogDestination with your intended log folder, as shown in the script's own examples, and those exact locations are checked instead of the defaults. The semicolon form matters: a comma separated list passed to a second PowerShell process can be split at the spaces in folder names.
 
-Done looks like: your review sessions on the board and checkable, and either "File Save Log live" with real recent saves in the panel, or, if that module would not cooperate after troubleshooting, "parked to a later version" with the rest of the board complete. Both are valid endings; the File Save Log is the one module that touches your real computer, and it is designed to fail politely rather than leave a mess.
+Done looks like: your review sessions on the board and checkable, and either "File Save Log live" with real recent saves in the panel (rendered from the board's File Saves archive, with its count read back against the run's eligible count), or, if that module would not cooperate after troubleshooting, "parked to a later version" with the rest of the board complete. Both are valid endings; the File Save Log is the one module that touches your real computer, and it is designed to fail politely rather than leave a mess.
 
 ## Step 6: Close (the end of prompt 05, plus prompt 06 scheduled)
 
@@ -75,7 +75,7 @@ Muse schedules a one-time Day 7 tuning session, seven days out, so the board get
 - "What should I do next?"
 - "Clean out the Parking Lot with me."
 
-And the standing rule: let your Muse know at any time if you want to modify anything about your panel. Names, panels, routines, times, and Muse's own behaviour are all yours to change by asking.
+And the standing rule: let your Muse know at any time if you want to modify anything about your panel. Names, panels, routines, times, and Muse's own behavior are all yours to change by asking.
 
 ## Optional extra: local file links
 

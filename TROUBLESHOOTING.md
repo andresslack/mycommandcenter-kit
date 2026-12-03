@@ -36,7 +36,7 @@ Nothing is lost. Each install prompt stands alone, and the board saves state as 
 
 ## Muse added a task with a date I never gave it
 
-That breaks a core rule (Operating Rules, rule 3). Point at the task and say so. Ask Muse to clear the field and to re-read its operating rules. If it repeats, note it in feedback; it is exactly the kind of behaviour the kit needs to hear about.
+That breaks a core rule (Operating Rules, rule 3). Point at the task and say so. Ask Muse to clear the field and to re-read its operating rules. If it repeats, note it in feedback; it is exactly the kind of behavior the kit needs to hear about.
 
 ## I want to start over
 

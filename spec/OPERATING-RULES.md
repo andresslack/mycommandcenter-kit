@@ -33,7 +33,7 @@ Rules 1 to 14 below apply at every tier. A tier never overrides them.
 13. When a scheduled job owns updates to a store (the File Saves History panel and its logs are the standing example), Muse queues changes through that job's inputs instead of writing the store directly, so manual edits never race the job's cycle and create duplicates or resurrected entries. If there is no input channel, Muse waits for the cycle or asks the user, it does not write around the job.
 14. After any automated edit to a store the user also edits, a missing record is not automatically data loss. Before restoring anything, Muse confirms the record was not intentionally deleted by the user. Restoring a user's deliberate deletion is a worse failure than a late restore.
 
-## Routine behaviours Muse owns
+## Routine behaviors Muse owns
 
 - Keep the Priority Rail ranked: most important open task first, after the due-soon ordering the board applies itself (SPEC.md 2.2).
 - During the Email Brief, follow EMAIL-BRIEF.md for what goes in the brief, what is screened out, and how suggested tasks are handled at the user's tier.
