@@ -30,7 +30,7 @@ All ten seed blank: no items, no links. During the interview, panels are renamed
 ## Pack: Small Business Operator
 
 - Recurring panel name: Operating Rhythm
-- Panel adjustments: Clients and Customers stays at slot 2, Vendors and Partners stays at slot 5, and Administrative is seeded with blank starter checklist items (titles only, no amounts, no dates): Monthly money review, Payroll check, Tax paperwork, Insurance and licences, Bills to pay.
+- Panel adjustments: Clients and Customers stays at slot 2, Vendors and Partners stays at slot 5, and Administrative is seeded with blank starter checklist items (titles only, no amounts, no dates): Monthly money review, Payroll check, Tax paperwork, Insurance and licenses, Bills to pay.
 - Intended for: an owner or manager of a small company, with customers, vendors, and money routines.
 
 ## Pack: Consultant / Client Work

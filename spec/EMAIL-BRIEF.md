@@ -84,12 +84,12 @@ Rules for the writer:
 - open_url: per section 6.
 - In the combined stack (section 7), each run's metadata comment stays attached to its own run. Never merge two runs' metadata. The stack fit steps in section 7 may remove the oldest days' comments, in their stated order, only when the notes limit requires it.
 
-## 5. The Add to To-do's modal (board behaviour; see also SPEC.md)
+## 5. The Add to To-do's modal (board behavior; see also SPEC.md)
 
 - Every Needs action and FYI bullet with a bold lead renders a gold "Add to To-do's" button in the brief reader. Clicking it opens a modal with the full expanded to-do field set, prefilled:
   - Name = the bold lead. Context = the full bullet text, including its mailbox tag and the brief name.
   - Due Date, Category, SubCategory, Waiting On, Estimate, Notes, and Priority Tag prefilled from the TODOSUGGEST metadata for that bullet (primary source), falling back to explicit signals in the bullet text.
-  - In the modal, Category and SubCategory are real dropdowns fed from the user's own Category table (the taxonomy table, SPEC.md section 2.8), with SubCategory options following the chosen Category and the metadata suggestion preselected when it is in the table. They are dropdowns here, not free-text fields.
+  - In the modal, Category and SubCategory are real dropdowns fed from the user's own Category table (the taxonomy table, SPEC.md section 2.8), with SubCategory options following the chosen Category and the metadata suggestion preselected when it is in the table. They are dropdowns here, not free-text fields. Their lists sort A-Z (case-insensitive) with a value named "Other" pinned last, like every other taxonomy picker (SPEC.md section 2.8).
 - Nothing is added until the user confirms in the modal. Cancel, clicking the backdrop, and Escape add nothing.
 - A successful add flips that bullet's button to "Added ✓", even if the user edited the name in the modal. Matching is by open task (title match after the add, using the same dedupe as the rail): while a matching open task exists, the button shows "Added ✓"; when that task is completed or deleted, the button frees up. This is what stops bullets anywhere in the stack from ever duplicating.
 - Adding from the modal places the task at the bottom of the rail (the end of the user's manual order). Due dates in the metadata do not change that; the board's own due-soon view ordering still surfaces it.
@@ -128,7 +128,7 @@ Rules for the writer:
 - The brief-arrival pop-up: a publication record on the board holds the newest published brief heading, the stamp of when it landed, and the acknowledged heading. The board's own write path updates the record when a stack push changes the top heading; a byte-identical re-push records nothing. At dashboard load, in any session or on any device, if the published heading differs from the acknowledged heading, a "New email brief" dialog shows. Choosing Close or Open brief in the dialog records the acknowledgment through a dedicated action (SPEC.md section 6), so the dialog does not return for that brief. The dialog shows two lines, "Scheduled:" (the brief's slot time) and "Landed:" (the recorded stamp), falling back to "First seen:" when no stamp was recorded. While the board is open it also polls the heading every 60 seconds and refetches when the tab returns to the foreground; the dialog never auto-dismisses. The brief checker gains no duty in this design: the record is written by the board's publication path, not by the checker.
 - Amended briefs (the stale-brief rule): the heading check also returns a content version, a hash of the entry's notes. When the heading or the version differs from what an open board holds, the board refetches silently within one poll cycle, and the brief reader always resolves the entry from live dashboard data, never from a snapshot taken when the board loaded. An amended brief never re-announces: the pop-up keys only off headings.
 
-## 8. Failure behaviour
+## 8. Failure behavior
 
 - If an inbox cannot be read on a run, brief the rest and name the inbox that failed at the top of the brief. Do not present a partial brief as complete. A configured mailbox whose account is not connected in Muse is the standing case of this rule: it is excluded and named, its watermark never advances, and the brief is not a failure. A connected mailbox that cannot be swept is different: the run fails, per the next bullet.
 - If a run fails before the brief is written to the board, or any connected mailbox cannot be swept at all, no watermark advances (no mailbox's, and not the global one) and the slot is not marked complete, so the next checker run retries the same windows. Never silently skip a day: surface repeated failures at the next conversation.

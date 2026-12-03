@@ -1,5 +1,5 @@
 {
-  "_notes": "OPTIONAL demo data. Load only if the user explicitly asks to see a populated board. Every title is fictional and generic. Loading demo data must be a single, clearly labelled action, and deleting it must be a single action too (delete exactly the items listed here, with the user's confirmation). Never mix demo data with the user's real data silently.",
+  "_notes": "OPTIONAL demo data. Load only if the user explicitly asks to see a populated board. Every title is fictional and generic. Loading demo data must be a single, clearly labeled action, and deleting it must be a single action too (delete exactly the items listed here, with the user's confirmation). Never mix demo data with the user's real data silently.",
   "items": [
     {
       "panel": "Projects",
