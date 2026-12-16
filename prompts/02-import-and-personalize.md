@@ -17,6 +17,6 @@ You are helping me bring my existing tasks into MyCommandCenter and finish perso
 
 4. Show me the full result before finishing: tasks added and their order, items per panel, items parked. Then walk the Priority Rail ranking with me, moving anything I say to move.
 
-5. Quick Open: ask which websites I open every day, add them as links (confirm any URL you are unsure of with me first).
+5. Quick Open: ask which websites I open every day, add them as links (confirm any URL you are unsure of with me first). Tell me Quick Open has a live search over titles and subtitles, and that I can star entries to keep them on top. If any imported To-do clearly belongs to one Workstream panel, or to one item in it, offer to link it there on the board; link only where I confirm, and never invent a link. Workstream links are board-only and have no Bridge keys.
 
 6. Checkpoint: read the board back and confirm the counts match what you reported in step 4. Remind me I can rename or remove anything at any time, and name the next steps (03 Email Brief, 04 Bridge, 05 reviews and file log).

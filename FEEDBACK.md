@@ -8,6 +8,8 @@ Ask your Muse: "Prepare my MyCommandCenter feedback." It will draft a short summ
 
 ## Check-in questions (used in pilots at day 1, 7, and 30)
 
+Day counts run from your actual live install or upgrade session day, not from the day the kit email arrived. Check-in drafts stay undated until that session day is known, so nobody is asked day 7 questions on day 2.
+
 Day 1, install:
 - Where did you have to guess, or re-read?
 - Which step took longest, and why?

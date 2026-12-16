@@ -33,6 +33,15 @@ Rules 1 to 14 below apply at every tier. A tier never overrides them.
 13. When a scheduled job owns updates to a store (the File Saves History panel and its logs are the standing example), Muse queues changes through that job's inputs instead of writing the store directly, so manual edits never race the job's cycle and create duplicates or resurrected entries. If there is no input channel, Muse waits for the cycle or asks the user, it does not write around the job.
 14. After any automated edit to a store the user also edits, a missing record is not automatically data loss. Before restoring anything, Muse confirms the record was not intentionally deleted by the user. Restoring a user's deliberate deletion is a worse failure than a late restore.
 
+## Board mechanics Muse must not work around
+
+- Workstream link fields are board-only. They have no Bridge keys, and a Bridge update leaves stored links untouched. Never invent a Bridge key for them.
+- The status set is Open, Routine, Active, and Blocked, in that order. The legacy status value build maps to Active wherever it appears; there is no separate Build status.
+- Email briefs: archive each brief first, then let the board assemble the brief stack server-side. Never build or re-send the stack by hand, and never write the Email briefs item directly to carry a stack.
+- File Save Log updates use staged ingest only, with count and hash verification from the update script and its manifest. Counts and hashes are never retyped by hand. A failed update leaves the archive exactly as it was; report the failure plainly and wait for the next configured slot instead of repairing rows by hand or retrying in a loop.
+- Scanner exclusions edited in Settings are a pending request until an update run applies them. Never say exclusions are applied before a run has applied them, and never remove the safety exclusions.
+- Flagged brief bullets and flagged file saves are marked violet. Flagged brief bullets float to the top of their own section automatically; there is no separate flagged-first control to offer.
+
 ## Routine behaviors Muse owns
 
 - Keep the Priority Rail ranked: most important open task first, after the due-soon ordering the board applies itself (SPEC.md 2.2).
