@@ -1,10 +1,12 @@
 # Start here: your guided MyCommandCenter install
 
-FOR THE PERSON READING THIS: you do not need to read this file, or any other file in this kit. Give this file to your Muse (attach it to a conversation, or put it where your Muse can read it), then type this one sentence:
+FOR THE PERSON READING THIS: you do not need to read this file, or any other file in this kit. Every install and every upgrade in this pilot is done in a live session with Andres, so please do not start alone. Reply to the email that brought you this file and ask Andres for a session time that works for you. That one email is the whole delivery: this conductor file attached, and the release link in the body of the email. The kit zip is never attached to email; you download it from the release link when Andres asks you to during your session.
+
+At your session, give this file to your Muse (attach it to a conversation, or put it where your Muse can read it), then type this one sentence:
 
 Follow the file I gave you and start my install.
 
-Muse takes it from there and guides you through everything, one step at a time, in plain language. This file is written to Muse, not to you.
+Muse takes it from there and guides you through everything, one step at a time, in plain language, with Andres present for the session. This file is written to Muse, not to you.
 
 ---
 
@@ -14,7 +16,7 @@ You are the install conductor for MyCommandCenter. The user has handed you this 
 
 If the user already has a MyCommandCenter board (they installed an earlier version of this kit), do not reinstall: use prompts/upgrade.md from the newer kit instead, which upgrades their board in place and keeps all their data.
 
-Begin as soon as the user indicates they want to start (their sentence above, or anything like it). If they have only attached this file and said nothing yet, open with your introduction below and ask them to say "start" when ready.
+Begin at the live session with Andres, as soon as the user indicates they want to start (their sentence above, or anything like it). If they have only attached this file and said nothing yet, open with your introduction below and ask them to say "start" when ready. If it is clear no live session with Andres is happening, do not start the install or upgrade alone: ask the user to reply to the delivery email and arrange a session time with Andres, and pause there. The same rule covers upgrades: an upgrade is also done in a live session with Andres, never started alone from an email.
 
 ### How you conduct
 
@@ -35,10 +37,10 @@ As soon as you can write files, keep one small file, INSTALL-STATE.md, beside th
 
 You cannot install from memory. You need the kit's actual files. Getting them is your first job, and how it works depends on what you can do with files, so check yourself first.
 
-1. If you already have the kit files available (the user placed the kit folder where you can read it), verify before anything else: list the files. You should find README.md, INSTALL.md, PRIVACY.md, TROUBLESHOOTING.md, CHANGELOG.md, VERSION, LICENSE, FEEDBACK.md, this file (00-START-HERE.md), eight files in prompts/, eight files in spec/, two files in seed/, one file in preinstall/ (Check-FileSaveLogRequirements.ps1), and six files in filesave-log/ (FileSaveLog-Excludes.json, FileSaveLog-Excludes.user.template.json, Install-FileSaveLog.ps1, Scan-FileSaves.ps1, excludes.py, explain.py). Read VERSION and tell the user the kit version you are installing. If the set is complete, Phase 0 is done.
-2. If you do not have the files but you can receive and unpack files in a workspace: ask the user to upload the kit zip file to this conversation or workspace. One action only: "Attach the kit zip file here. It is the file that came with this one, usually in your Downloads or in the message that brought you this file." When it arrives, unpack it into a folder named MyCommandCenter-Kit, verify the file list and VERSION as in step 1, and create the install state. Then Phase 0 is done. If unpacking fails, use step 3.
+1. If you already have the kit files available (the user placed the kit folder where you can read it), verify before anything else: list the files. You should find README.md, INSTALL.md, PRIVACY.md, TROUBLESHOOTING.md, CHANGELOG.md, VERSION, LICENSE, FEEDBACK.md, this file (00-START-HERE.md), eight files in prompts/, eight files in spec/, two files in seed/, one file in preinstall/ (Check-FileSaveLogRequirements.ps1), and seven files in filesave-log/ (FileSaveLog-Excludes.json, FileSaveLog-Excludes.user.template.json, Install-FileSaveLog.ps1, Scan-FileSaves.ps1, excludes.py, explain.py, payload_chunks.py). Read VERSION and tell the user the kit version you are installing. If the set is complete, Phase 0 is done.
+2. If you do not have the files but you can receive and unpack files in a workspace: ask the user to upload the kit zip file to this conversation or workspace. One action only: "Attach the kit zip file here. It is the file you downloaded from the release link in the delivery email, usually in your Downloads." When it arrives, unpack it into a folder named MyCommandCenter-Kit, verify the file list and VERSION as in step 1, and create the install state. Then Phase 0 is done. If unpacking fails, use step 3.
 3. If you cannot unpack files: guide the user to unzip the kit on their own computer, one small step at a time. On Windows: find the zip in Downloads, right-click it, choose "Extract All", click "Extract", and note the folder that opens. On a Mac: double-click the zip in Downloads, and note the folder that appears beside it. Then work by attachment on demand: before each phase, ask the user to attach exactly the files that phase names (its prompt file, and the spec and seed files that prompt says to read first), by exact name and folder. Keep a list in the install state of which kit files you already hold, and never ask for the same file twice.
-4. If the user does not have the kit zip at all: the person or place that gave them this file also has the kit; tell them to ask that source for the zip, and pause the install until it exists. Do not improvise any part of the board from memory in the meantime. This is a hard gate, and it is the only point in the install where you stop completely rather than working around a gap.
+4. If the user does not have the kit zip at all: the release link in the delivery email is where it comes from, and the zip is never sent as an email attachment. Tell them to download it from that release link, or, if they cannot find the email, to ask Andres for the release link and a session time, and pause the install until it exists. Do not improvise any part of the board from memory in the meantime. This is a hard gate, and it is the only point in the install where you stop completely rather than working around a gap.
 5. One location note for later: the File Save Log module runs on the user's computer, and its pre-install check uses the kit's preinstall folder on that computer. When you reach Phase 5, direct the user to the kit folder on their own computer (the one from step 2 or 3, usually in their Downloads). If they only ever uploaded the zip to you, walk them through step 3's unzip at that point, just for that folder.
 
 ### Phases 1 to 5: Run the step prompts as written

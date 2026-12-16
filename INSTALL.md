@@ -2,9 +2,9 @@
 
 ## Start here: the guided install (recommended)
 
-You do not need to read this guide. Give the file 00-START-HERE.md, at the front of this kit, to your Muse, and type one sentence: "Follow the file I gave you and start my install." Your Muse then leads the entire install in conversation: it gets the kit files into place with you, builds the board, runs the interviews, and handles the module setups one step at a time, checking each step with you as it goes. You can pause at any checkpoint and resume later by giving your Muse the same file in a new conversation and saying "continue my install."
+You do not need to read this guide. Every install and every upgrade in this pilot is done in a live session with Andres, so please do not start alone: reply to the delivery email and ask Andres for a session time. Delivery is one email, with the conductor file 00-START-HERE.md attached and the release link in the body; the kit zip is never attached to email. At your session, give 00-START-HERE.md to your Muse, and type one sentence: "Follow the file I gave you and start my install." Your Muse then leads the entire install in conversation: it gets the kit files into place with you, builds the board, runs the interviews, and handles the module setups one step at a time, checking each step with you as it goes. You can pause at any checkpoint and resume later by giving your Muse the same file in a new conversation and saying "continue my install."
 
-This guide remains as the reference, and as the manual route: if you prefer to run the install yourself, the six steps below are the same install, one prompt at a time.
+This guide remains as the reference for the session: the six steps below are the same install, one prompt at a time, run with Andres present.
 
 ## The six steps (manual route and reference)
 
@@ -32,7 +32,7 @@ Done looks like: counts that match (tasks added, items per panel, items parked),
 
 ## Step 3: Email Brief (prompt: prompts/03-email-brief-setup.md)
 
-Walk through connecting each email account, choose your brief times, name anyone whose mail always matters, and run a live test brief.
+Walk through connecting each email account, choose up to six brief times a day (blank slots show no chip or checkbox; all six blank shows three starter chips, Brief 1 to Brief 3), name anyone whose mail always matters, and run a live test brief.
 
 Done looks like: a scheduled job at your times, a test brief in chat, and the same brief written into your routines panel.
 
@@ -63,7 +63,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Check-FileSaveLogRequireme
 
 Optional, if you already know your folders: add -Folders with your folders as one quoted string separated by semicolons, and -LogDestination with your intended log folder, as shown in the script's own examples, and those exact locations are checked instead of the defaults. The semicolon form matters: a comma separated list passed to a second PowerShell process can be split at the spaces in folder names.
 
-Done looks like: your review sessions on the board and checkable, and either "File Save Log live" with real recent saves in the panel (rendered from the board's File Saves archive, with its count read back against the run's eligible count), or, if that module would not cooperate after troubleshooting, "parked to a later version" with the rest of the board complete. Both are valid endings; the File Save Log is the one module that touches your real computer, and it is designed to fail politely rather than leave a mess.
+At setup you are offered automatic File Save Log update times of 4:30 AM and 1:00 PM to accept or change, with a third slot blank; all slots blank means auto-updates off. If File Save Log is skipped, no auto-update times are active, no checker is scheduled, and the panel and Settings show one plain line: "File Save Log is not installed, so file saves are not being tracked." Done looks like: your review sessions on the board and checkable, and either "File Save Log live" with real recent saves in the panel (rendered from the board's File Saves archive, with its count read back against the run's eligible count), or, if that module would not cooperate after troubleshooting, "parked to a later version" with the rest of the board complete. Both are valid endings; the File Save Log is the one module that touches your real computer, and it is designed to fail politely rather than leave a mess.
 
 ## Step 6: Close (the end of prompt 05, plus prompt 06 scheduled)
 
